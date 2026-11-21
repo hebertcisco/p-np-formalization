@@ -1,0 +1,21 @@
+name: lean
+on:
+  push:
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          lean-version: leanprover/lean4:v4.36.0
+      - name: Typecheck with plain lean (no dependencies)
+        run: lean PvsNP.lean
+      - name: Fail on sorryAx
+        run: |
+          out=$(lean PvsNP.lean 2>&1)
+          echo "$out"
+          if echo "$out" | grep -q "sorryAx"; then
+            echo "ERROR: sorryAx found"; exit 1
+          fi

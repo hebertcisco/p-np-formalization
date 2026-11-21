@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "P vs NP — Formalization of the Statement in Lean 4"
+message: "If you use this formalization, please cite it as below."
+type: software
+license: MIT
+repository-code: "https://github.com/hebertcisco/p-np-formalization"
+authors:
+  - name: "p-np-formalization contributors"
+abstract: >-
+  Lean 4 (core only, no Mathlib) formalization of the statement P = NP:
+  Turing-machine models, complexity classes P, NP, coNP, a certificate-based
+  NP definition, the proposition PvsNP.PEqNP, and fully proved easy facts
+  (P ⊆ NP, P closed under complement, P = NP → NP = coNP), with no sorry
+  and no extra axioms.
+keywords:
+  - lean4
+  - formalization
+  - complexity-theory
+  - p-vs-np
+version: 0.1.0

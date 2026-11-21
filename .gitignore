@@ -1,0 +1,11 @@
+.lake/
+build/
+lake-package.log
+lake-manifest.json
+lean-package.log
+*.olean
+*.ilean
+*.trace
+.DS_Store
+*~
+\#*\#

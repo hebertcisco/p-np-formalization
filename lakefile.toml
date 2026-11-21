@@ -1,0 +1,10 @@
+name = "p-np-formalization"
+version = "0.1.0"
+edition = "2022-12-08"
+leanVersion = "leanprover/lean4:v4.36.0"
+defaultTargets = ["PvsNP"]
+
+[[lean_lib]]
+name = "PvsNP"
+srcDir = "."
+roots = ["PvsNP"]
